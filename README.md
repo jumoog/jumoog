@@ -1,19 +1,20 @@
 # Hi, I'm Kilian 👋
 
-I am based in the Munich area of Germany and build tools to solve my own problems.
+Munich-based developer building tools to solve my own problems.
 
 ## About Me
 
-- Automation enthusiast: from ad skipping to network tooling
-- Tinkering with embedded systems, networking, and bots
+- **Jellyfin enthusiast** with plugins for search and intro skipping
+- **Automation builder**: from ad skipping to clipboard file transfer and SOCKS5 proxies
+- **Problem solver** with a focus on scraping, networking, and media tools
+- **Tinkering** with embedded systems and Discord bots
 
-## Org: [Intro Skipper](https://github.com/intro-skipper)
+## Jellyfin Plugins
 
-Maintainer of **[intro-skipper](https://github.com/intro-skipper/intro-skipper)** — a Jellyfin plugin that automatically detects and skips intro/credit sequences. ⭐ 2.4k
-
-## Stats
-
-![jumoog's GitHub stats](https://github-readme-stats.vercel.app/api?username=jumoog&show_icons=true&hide_border=true&theme=dark)
+| Plugin | Description | Stars |
+|--------|-------------|-------|
+| [intro-skipper](https://github.com/intro-skipper/intro-skipper) | Auto-detect & skip intros/credits | ⭐ 2.4k |
+| [jellyfin-plugin-meilisearch](https://github.com/arnesacnussem/jellyfin-plugin-meilisearch) | Full-text search via Meilisearch | ⭐ 284 |
 
 ## Connect
 
